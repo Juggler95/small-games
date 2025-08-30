@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rock paper scissors</title>
+  </head>
+  <body>
+    <h1 id="header-text">You Won!</h1>
+    <h1 id="win-streak">Win Streak: 0</h1>
+
+    <div class="input-container">
+      <button id="rock-button" onclick="playerMove = 1;">Rock</button>
+
+      <button id="paper-button" onclick="playerMove = 2;">Paper</button>
+
+      <button id="scissors-button" onclick="playerMove = 3">Scissors</button>
+
+      <button type="submit" id="submit-button" onclick="winner()">
+        Submit
+      </button>
+    </div>
+    <script src="scripts/main.js"></script>
+
+  </body>
+</html>

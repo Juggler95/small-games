@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  outline: none;
+  font-family: sans-serif;
+}
+
+article {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.text-container {
+  border-bottom: 2px solid black;
+  display: flex;
+  gap: 2rem;
+  margin-top: 5rem;
+  font-size: 2rem;
+}
+
+#game-board {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  background-color: lightgray;
+
+  margin-top: 8rem;
+  border-radius: 0.5rem;
+  gap: 1rem;
+  padding: 2rem;
+}
+
+.tiles {
+  width: 150px;
+  height: 150px;
+  background-color: red;
+  border: 2px solid black;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  border-radius: 0.7rem;
+  font-weight: bolder;
+  font-size: 5rem;
+  color: white;
+}
+
+.stay-fliped {
+  width: 150px;
+  height: 150px;
+  background-color: gray;
+  border: 2px solid black;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  border-radius: 0.7rem;
+  font-weight: bolder;
+  font-size: 5rem;
+  color: white;
+}
+
+.tiles:hover {
+  background-color: green;
+}
+
+#reset-button {
+  margin-top: 3rem;
+  width: 300px;
+  height: 100px;
+  background-color: red;
+  border: 3px solid black;
+  border-radius: 0.5rem;
+  font-weight: bolder;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+#reset-score {
+  margin-top: 3rem;
+  width: 300px;
+  height: 100px;
+  background-color: red;
+  border: 3px solid black;
+  border-radius: 0.5rem;
+  font-weight: bolder;
+  font-size: 2rem;
+  cursor: pointer;
+}
